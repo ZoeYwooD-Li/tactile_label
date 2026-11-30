@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+cache/inventory.json
+cache/index.json
+cache/index-topics.json
+cache/*/index.json
+cache/*/index-topics.json
+cache/*/v2-*
+data/history/
+data/*.tmp
+.env
+*.db3
+*.mcap
+*.tar.zst
